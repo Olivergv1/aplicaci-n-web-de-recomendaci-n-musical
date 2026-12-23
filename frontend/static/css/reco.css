@@ -1,0 +1,60 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Roboto, sans-serif;
+  background: linear-gradient(135deg, #121212, #181818);
+  color: #f9fafb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Sección principal */
+section#resultado {
+  background-color: #181818;
+  padding: 2.5rem 2rem;
+  border-radius: 1rem;
+  width: 100%;
+  max-width: 500px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+  text-align: center;
+  display: none; /* Se activa con JS */
+}
+
+/* Título */
+#resultado h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: #1db954;
+}
+
+/* Texto de recomendación */
+#texto {
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+  color: #b3b3b3;
+}
+
+/* Reproductor */
+audio {
+  width: 100%;
+  margin-bottom: 1rem;
+  background-color: #181818;
+  border-radius: 0.5rem;
+}
+
+a svg {
+  transition: transform 0.3s ease, filter 0.3s ease;
+  transform-origin: center;
+}
+
+a:hover svg {
+  transform: scale(1.1); /* Agrandar SVG */
+  filter: drop-shadow(0 0 6px rgba(29, 185, 84, 0.5)); /* Brillo alrededor */
+}

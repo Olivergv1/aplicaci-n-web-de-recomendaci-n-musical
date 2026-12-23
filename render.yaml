@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: weeksound
+    runtime: static
+    buildCommand: echo "Weeksound static frontend ready"
+    staticPublishPath: ./frontend
+    headers:
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
+      - path: /*
+        name: Permissions-Policy
+        value: microphone=(self), autoplay=(self)
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+    routes:
+      - type: redirect
+        source: /frontend/*
+        destination: /*
+      - type: rewrite
+        source: /register
+        destination: /register.html
+      - type: rewrite
+        source: /encuesta
+        destination: /encuesta.html
+      - type: rewrite
+        source: /reproductor
+        destination: /reproductor.html

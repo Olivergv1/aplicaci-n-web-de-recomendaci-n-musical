@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weeksound — Reproductor y Reconocedor Musical</title>
+    <link rel="icon" href="./static/images/favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./static/css/reproductor.css" />
+  </head>
+  <body>
+    <header class="ws-header">
+      <div class="header-left">
+        <div class="logo" aria-hidden="true">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            version="1.0"
+            width="48"
+            viewBox="0 0 960.000000 1280.000000"
+            preserveAspectRatio="xMidYMid meet"
+          >
+            <g
+              transform="translate(0.000000,1280.000000) scale(0.100000,-0.100000)"
+              fill="#ffffff"
+              stroke="none"
+            >
+              <path
+                d="M4192 12468 c-86 -42 -135 -365 -162 -1068 -6 -140 -12 -261 -15 -267 -2 -7 -14 -13 -25 -13 -11 0 -20 -7 -20 -15 0 -8 9 -15 20 -15 12 0 20 -7 20 -17 -1 -52 -35 -152 -80 -230 -96 -168 -112 -243 -140 -693 -28 -426 -94 -649 -250 -835 -25 -30 -122 -141 -217 -249 -445 -504 -579 -705 -706 -1068 -137 -388 -167 -647 -101 -875 44 -155 134 -291 267 -405 75 -65 251 -184 329 -224 99 -50 108 -174 34 -480 -70 -289 -77 -356 -79 -689 -1 -172 4 -339 11 -410 24 -224 63 -509 103 -745 22 -129 40 -241 42 -249 3 -23 -111 -77 -192 -92 -55 -9 -89 -10 -142 -2 -68 11 -93 22 -289 124 -99 52 -210 79 -319 79 -151 -1 -217 -52 -207 -159 6 -66 74 -213 134 -287 52 -66 146 -128 236 -157 65 -20 90 -22 281 -21 l210 1 141 46 c173 56 204 62 226 45 11 -8 42 -95 82 -228 36 -118 73 -240 84 -270 52 -147 125 -288 184 -356 l30 -34 -26 -132 c-14 -72 -31 -185 -38 -250 -28 -286 46 -525 231 -747 72 -88 102 -153 232 -506 98 -266 197 -433 312 -526 78 -62 201 -118 289 -128 143 -18 219 4 316 93 139 128 120 263 -83 591 -80 128 -149 271 -164 335 -6 25 -11 68 -11 95 l0 50 194 190 c250 245 305 320 366 500 15 44 39 112 54 152 36 99 53 227 66 501 14 299 34 409 99 524 30 55 41 60 41 19 0 -45 53 -245 95 -356 49 -130 104 -240 172 -344 70 -105 91 -159 99 -258 7 -95 -10 -219 -65 -457 -78 -339 -88 -437 -64 -679 20 -208 77 -292 362 -531 79 -67 148 -128 152 -136 4 -8 11 -32 14 -53 4 -27 19 -51 49 -81 158 -159 539 -168 625 -15 19 34 22 50 18 90 -8 69 -39 119 -183 304 -202 258 -255 365 -256 515 0 91 14 154 52 240 16 36 35 107 44 162 27 168 99 365 230 627 130 260 181 376 276 636 19 52 34 269 34 505 1 169 -30 247 -220 552 -110 176 -172 302 -194 395 -6 29 -13 99 -15 155 -1 57 -6 148 -10 203 -24 310 87 617 290 803 113 104 172 118 351 83 153 -29 198 -28 229 5 14 15 27 43 30 63 4 20 8 44 10 53 6 34 -16 170 -42 251 -31 100 -75 190 -161 327 -161 259 -265 400 -393 535 l-70 73 25 37 c56 83 87 204 105 415 17 205 -8 368 -89 571 -51 126 -208 442 -270 539 -67 105 -238 442 -245 483 -5 27 0 46 24 89 41 73 42 141 4 224 -22 48 -27 74 -27 134 -1 93 25 151 139 320 42 63 88 136 101 162 34 67 61 173 69 272 l7 86 32 -22 c49 -35 142 -126 172 -169 17 -25 31 -36 37 -30 21 21 -102 158 -205 229 -42 29 -48 37 -48 69 0 20 -5 76 -11 125 -7 49 -9 91 -6 94 3 3 23 -4 45 -15 27 -14 43 -17 47 -10 9 13 11 11 -52 43 l-53 26 0 118 c1 139 10 185 50 251 41 66 104 235 137 368 23 90 27 130 28 243 0 152 -10 185 -68 221 -43 27 -116 20 -199 -19 -35 -17 -88 -41 -118 -54 -30 -14 -123 -65 -205 -115 -180 -108 -232 -135 -308 -159 -57 -18 -58 -18 -130 6 -151 49 -177 52 -537 58 -302 6 -349 9 -372 24 -59 39 -158 142 -296 308 -234 280 -330 373 -493 470 -90 55 -85 53 -117 38z"
+              />
+            </g>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <h1>Weeksound</h1>
+          <div class="reloj">
+            <span id="dia">Día</span>
+            <span class="sep">•</span>
+            <span id="hora">00:00</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="header-right">
+        <span class="user-badge" id="badgeUsuario">Usuario</span>
+        <span class="mood-badge" id="badgeAnimo">Estado: Feliz</span>
+        <a class="header-btn secondary" href="./encuesta.html">Editar Encuesta</a>
+        <button type="button" class="header-btn danger" onclick="salir()">
+          Salir
+        </button>
+      </div>
+    </header>
+
+    <div class="dashboard">
+      <!-- COLUMNA IZQUIERDA: Estado de ánimo, recomendación y video -->
+      <aside class="panel panel-left">
+        <section class="card-block">
+          <h2>Tu Estado de Ánimo</h2>
+          <p class="subhint">Cambia tu ánimo para adaptar música y video al instante.</p>
+          <div class="mood-selector" id="moodSelector">
+            <button type="button" class="mood-btn" data-mood="feliz" onclick="cambiarEstadoAnimo('feliz')">
+              😊 Feliz
+            </button>
+            <button type="button" class="mood-btn" data-mood="triste" onclick="cambiarEstadoAnimo('triste')">
+              😢 Triste
+            </button>
+            <button type="button" class="mood-btn" data-mood="pensativo" onclick="cambiarEstadoAnimo('pensativo')">
+              🤔 Pensativo
+            </button>
+            <button type="button" class="mood-btn" data-mood="energético" onclick="cambiarEstadoAnimo('energético')">
+              ⚡ Energético
+            </button>
+            <button type="button" class="mood-btn" data-mood="confundido" onclick="cambiarEstadoAnimo('confundido')">
+              🌀 Confundido
+            </button>
+          </div>
+        </section>
+
+        <section class="card-block" id="resultado">
+          <div class="section-head">
+            <h2>Recomendación</h2>
+            <button type="button" class="btn-mini" onclick="voz()" title="Leer en voz alta">
+              🔊 Escuchar
+            </button>
+          </div>
+          <p id="texto" class="reco-texto">Cargando recomendación personalizada...</p>
+
+          <div class="external-links">
+            <a id="linkSpotify" target="_blank" rel="noopener noreferrer" class="ext-link spotify">
+              <span>Escuchar en Spotify</span>
+              <svg viewBox="0 0 256 256" width="16" height="16" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M128 0C57.308 0 0 57.309 0 128c0 70.696 57.309 128 128 128 70.697 0 128-57.304 128-128C256 57.314 198.697.007 127.998.007l.001-.006Zm58.699 184.614c-2.293 3.76-7.215 4.952-10.975 2.644-30.053-18.357-67.885-22.515-112.44-12.335a7.981 7.981 0 0 1-9.552-6.007 7.968 7.968 0 0 1 6-9.553c48.76-11.14 90.583-6.344 124.323 14.276 3.76 2.308 4.952 7.215 2.644 10.975Zm15.667-34.853c-2.89 4.695-9.034 6.178-13.726 3.289-34.406-21.148-86.853-27.273-127.548-14.92-5.278 1.594-10.852-1.38-12.454-6.649-1.59-5.278 1.386-10.842 6.655-12.446 46.485-14.106 104.275-7.273 143.787 17.007 4.692 2.89 6.175 9.034 3.286 13.72v-.001Zm1.345-36.293C162.457 88.964 94.394 86.71 55.007 98.666c-6.325 1.918-13.014-1.653-14.93-7.978-1.917-6.328 1.65-13.012 7.98-14.935C93.27 62.027 168.434 64.68 215.929 92.876c5.702 3.376 7.566 10.724 4.188 16.405-3.362 5.69-10.73 7.565-16.4 4.187h-.006Z"
+                  fill="#1ED760"
+                />
+              </svg>
+            </a>
+
+            <a id="linkYouTube" target="_blank" rel="noopener noreferrer" class="ext-link youtube">
+              <span>Buscar en YouTube</span>
+              <svg viewBox="0 0 256 180" width="16" height="16" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M250.346 28.075A32.18 32.18 0 0 0 227.69 5.418C207.824 0 127.87 0 127.87 0S47.912.164 28.046 5.582A32.18 32.18 0 0 0 5.39 28.24c-6.009 35.298-8.34 89.084.165 122.97a32.18 32.18 0 0 0 22.656 22.657c19.866 5.418 99.822 5.418 99.822 5.418s79.955 0 99.82-5.418a32.18 32.18 0 0 0 22.657-22.657c6.338-35.348 8.291-89.1-.164-123.134Z"
+                  fill="#ff0000"
+                />
+                <path fill="#FFF" d="m102.421 128.06 66.328-38.418-66.328-38.418z" />
+              </svg>
+            </a>
+
+            <button
+              type="button"
+              id="btnVerVideo"
+              class="ext-link video-btn"
+              onclick="mostrarVideoRecomendado()"
+            >
+              <span>🎬 Ver Video Recomendado</span>
+            </button>
+          </div>
+        </section>
+
+        <section id="videoRecomendado" class="card-block" style="display: none">
+          <div class="cabeza">
+            <div>
+              <p id="videoTitle">Cargando video...</p>
+              <p id="videoChannel">Canal: -</p>
+            </div>
+            <button type="button" onclick="cerrarVideo()" class="btn-cerrar" aria-label="Cerrar video">
+              ✕
+            </button>
+          </div>
+
+          <div class="video-container">
+            <iframe
+              id="youtubePlayer"
+              width="100%"
+              height="220"
+              src=""
+              title="Video musical recomendado"
+              frameborder="0"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen
+            ></iframe>
+          </div>
+
+          <div class="video-footer">
+            <a id="linkVideoDirecto" href="#" target="_blank" rel="noopener noreferrer">
+              Abrir en YouTube ↗
+            </a>
+          </div>
+        </section>
+      </aside>
+
+      <!-- COLUMNA CENTRAL: Reproductor musical y Reconocedor musical -->
+      <main class="panel panel-center">
+        <section class="card-block player-card">
+          <div class="now-playing">
+            <img
+              id="portadaCancion"
+              src=""
+              alt="Portada de la canción"
+              class="artwork"
+            />
+            <div class="track-meta">
+              <span class="track-badge" id="badgePista">Cargando...</span>
+              <h2 id="tituloCancion">Cargando canciones...</h2>
+              <p id="artistaCancion" class="track-artist">Preparando lista de reproducción</p>
+              <span id="badgeSintetizador" class="synth-badge" style="display: none">
+                🎹 Modo Sintetizador Web Audio (Offline)
+              </span>
+            </div>
+          </div>
+
+          <div class="visualizer-bars" id="visualizadorAudio" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span>
+          </div>
+
+          <div class="controles">
+            <button type="button" onclick="anteriorCancion()" title="Anterior">⏮</button>
+            <button type="button" onclick="pausar()" title="Pausar">⏸</button>
+            <button type="button" class="play-main" onclick="reproducir()" title="Reproducir">
+              ▶
+            </button>
+            <button type="button" onclick="siguienteCancion()" title="Siguiente">⏭</button>
+            <button type="button" id="btnAleatorio" onclick="cancionAleatoria()" title="Aleatoria">
+              🔀 Aleatorio
+            </button>
+            <button type="button" id="btnFavorito" onclick="toggleFavoritoActual()" title="Guardar en favoritos">
+              🤍 Favorito
+            </button>
+          </div>
+
+          <div class="reporductor">
+            <audio id="audio" controls></audio>
+          </div>
+
+          <div class="playlist-wrap">
+            <div class="section-head">
+              <h3>Lista recomendada (<span id="contadorPistas">0</span>)</h3>
+              <button
+                type="button"
+                class="btn-mini"
+                onclick="reproducirModoSintetizador()"
+                title="Generar música ambiental con Web Audio API"
+              >
+                🎹 Melodía de Ánimo
+              </button>
+            </div>
+            <ul id="listaCanciones" class="track-list"></ul>
+          </div>
+        </section>
+
+        <!-- RECONOCEDOR MUSICAL -->
+        <section class="card-block recognizer-card" id="reconocedorMusical">
+          <div class="section-head">
+            <h2>🎤 Reconocedor Musical y Detector de Ánimo</h2>
+          </div>
+          <p class="subhint">
+            Identifica una canción por título, letra, micrófono o archivo de audio local y adapta tus recomendaciones.
+          </p>
+
+          <div class="recognizer-tabs" role="tablist">
+            <button
+              type="button"
+              class="rec-tab active"
+              data-tab="texto"
+              onclick="cambiarTabReconocedor('texto')"
+            >
+              🔎 Letra / Título
+            </button>
+            <button
+              type="button"
+              class="rec-tab"
+              data-tab="microfono"
+              onclick="cambiarTabReconocedor('microfono')"
+            >
+              🎤 Micrófono
+            </button>
+            <button
+              type="button"
+              class="rec-tab"
+              data-tab="archivo"
+              onclick="cambiarTabReconocedor('archivo')"
+            >
+              📁 Archivo Audio
+            </button>
+          </div>
+
+          <!-- Modo 1: Texto / Letra / Artista -->
+          <div class="rec-panel active" id="recPanelTexto">
+            <div class="search-row">
+              <input
+                type="text"
+                id="inputReconocerTexto"
+                placeholder="Escribe título, artista o fragmento de letra..."
+              />
+              <button
+                type="button"
+                id="btnReconocerTexto"
+                onclick="reconocerPorTexto()"
+              >
+                Reconocer
+              </button>
+            </div>
+            <div class="quick-examples">
+              <span>Ejemplos:</span>
+              <button type="button" onclick="buscarEjemplo('Bohemian Rhapsody')">Bohemian Rhapsody</button>
+              <button type="button" onclick="buscarEjemplo('Tití Me Preguntó')">Tití Me Preguntó</button>
+              <button type="button" onclick="buscarEjemplo('Someone Like You')">Someone Like You</button>
+              <button type="button" onclick="buscarEjemplo('La Tierra del Olvido')">La Tierra del Olvido</button>
+            </div>
+          </div>
+
+          <!-- Modo 2: Micrófono -->
+          <div class="rec-panel" id="recPanelMicrofono">
+            <div class="mic-controls">
+              <button
+                type="button"
+                id="btnIniciarMicrofono"
+                class="btn-mic"
+                onclick="iniciarReconocimientoMicrofono()"
+              >
+                🎙️ Escuchar 5s y Detectar Ánimo
+              </button>
+              <button
+                type="button"
+                id="btnDetenerMicrofono"
+                class="btn-mic-stop"
+                style="display: none"
+                onclick="detenerReconocimientoMicrofono()"
+              >
+                ⏹ Detener
+              </button>
+            </div>
+            <canvas id="canvasMicrofono" width="460" height="80"></canvas>
+            <p id="estadoMicrofono" class="status-text">
+              Presiona el botón para analizar el ritmo ambiental o tararear/cantar un fragmento.
+            </p>
+          </div>
+
+          <!-- Modo 3: Archivo local -->
+          <div class="rec-panel" id="recPanelArchivo">
+            <label for="inputArchivoAudio" class="file-drop">
+              <span>📂 Selecciona un archivo de audio (.mp3, .wav, .ogg, .m4a)</span>
+              <input
+                type="file"
+                id="inputArchivoAudio"
+                accept="audio/*"
+                onchange="analizarArchivoAudio(event)"
+              />
+            </label>
+            <p id="estadoArchivo" class="status-text">
+              Analizaremos su energía acústica para detectar el ánimo y reproducirlo al instante.
+            </p>
+          </div>
+
+          <div id="resultadoAnalisis" class="analysis-summary" style="display: none"></div>
+          <div id="resultadosReconocimiento" class="recognition-results"></div>
+        </section>
+      </main>
+
+      <!-- COLUMNA DERECHA: Géneros, Favoritos e Historial -->
+      <aside class="panel panel-right">
+        <section class="card-block generos">
+          <h2>Géneros</h2>
+          <p id="genero" class="current-genre">Cargando género...</p>
+          <div id="lista-reproduccion" class="genre-buttons">
+            <button type="button" class="genre-day-btn" onclick="cambiarGenero(null)">
+              📅 Género del Día
+            </button>
+            <button type="button" data-genre="vallenato" onclick="cambiarGenero('vallenato')">
+              Vallenato
+            </button>
+            <button type="button" data-genre="acústica" onclick="cambiarGenero('acústica')">
+              Acústica
+            </button>
+            <button type="button" data-genre="baladas" onclick="cambiarGenero('baladas')">
+              Baladas
+            </button>
+            <button type="button" data-genre="electrónica" onclick="cambiarGenero('electrónica')">
+              Electrónica
+            </button>
+            <button type="button" data-genre="pop" onclick="cambiarGenero('pop')">
+              Pop
+            </button>
+            <button type="button" data-genre="reggaeton" onclick="cambiarGenero('reggaeton')">
+              Reggaeton
+            </button>
+            <button type="button" data-genre="rock" onclick="cambiarGenero('rock')">
+              Rock
+            </button>
+          </div>
+        </section>
+
+        <section class="card-block library-card">
+          <div class="library-tabs">
+            <button
+              type="button"
+              class="lib-tab active"
+              data-lib="favoritos"
+              onclick="cambiarTabBiblioteca('favoritos')"
+            >
+              ❤️ Favoritos (<span id="countFavoritos">0</span>)
+            </button>
+            <button
+              type="button"
+              class="lib-tab"
+              data-lib="historial"
+              onclick="cambiarTabBiblioteca('historial')"
+            >
+              🕒 Historial (<span id="countHistorial">0</span>)
+            </button>
+          </div>
+
+          <div id="panelFavoritos" class="lib-panel active">
+            <ul id="listaFavoritos" class="compact-list"></ul>
+          </div>
+
+          <div id="panelHistorial" class="lib-panel">
+            <div class="history-actions">
+              <button type="button" class="btn-mini danger" onclick="limpiarHistorialUI()">
+                Limpiar historial
+              </button>
+            </div>
+            <ul id="listaHistorial" class="compact-list"></ul>
+          </div>
+        </section>
+      </aside>
+    </div>
+
+    <script src="./scripts/storage.js"></script>
+    <script src="./scripts/reproductor.js"></script>
+  </body>
+</html>

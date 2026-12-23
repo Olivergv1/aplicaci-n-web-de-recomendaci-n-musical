@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weeksound — Página no encontrada (404)</title>
+    <link rel="icon" href="./static/images/favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body,
+      html {
+        margin: 0;
+        padding: 20px;
+        min-height: 100vh;
+        background: radial-gradient(circle at top left, #1c241e 0%, #121212 45%, #181818 100%);
+        color: #ffffff;
+        font-family: 'Poppins', 'Segoe UI', sans-serif;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .notfound-card {
+        max-width: 480px;
+        width: 100%;
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 20px;
+        padding: 36px 28px;
+        text-align: center;
+        box-shadow: 0 12px 36px rgba(0, 0, 0, 0.45);
+      }
+      .code {
+        font-size: 4rem;
+        font-weight: 700;
+        line-height: 1;
+        color: #1ed760;
+        margin: 0 0 12px;
+      }
+      h1 {
+        margin: 0 0 10px;
+        font-size: 1.5rem;
+      }
+      p {
+        margin: 0 0 24px;
+        color: #cbd5e1;
+        font-size: 0.95rem;
+        line-height: 1.5;
+      }
+      .actions {
+        display: flex;
+        gap: 12px;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+      a {
+        text-decoration: none;
+        padding: 11px 18px;
+        border-radius: 10px;
+        font-weight: 600;
+        font-size: 0.92rem;
+        transition: transform 0.2s ease, background-color 0.2s ease;
+      }
+      .btn-primary {
+        background: #1db954;
+        color: #ffffff;
+      }
+      .btn-primary:hover {
+        background: #1ed760;
+        transform: translateY(-1px);
+      }
+      .btn-secondary {
+        background: rgba(255, 255, 255, 0.08);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        color: #ffffff;
+      }
+      .btn-secondary:hover {
+        border-color: #1db954;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="notfound-card">
+      <div class="code">404</div>
+      <h1>Ruta no encontrada</h1>
+      <p>
+        No encontramos la página que estás buscando en Weeksound. Puedes volver al inicio o ir directo al reproductor musical.
+      </p>
+      <div class="actions">
+        <a class="btn-primary" href="./index.html">Ir al Inicio</a>
+        <a class="btn-secondary" href="./reproductor.html">Abrir Reproductor</a>
+      </div>
+    </main>
+  </body>
+</html>

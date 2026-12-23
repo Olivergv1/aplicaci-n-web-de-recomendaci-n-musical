@@ -1,0 +1,23 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #121212;
+  color: #b3b3b3;
+  text-align: center;
+  padding: 2rem;
+}
+
+input,
+select,
+button {
+  margin: 0.5rem;
+  padding: 0.5rem;
+}
+
+.container {
+  background: #181818;
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 0 15px rgba(29, 185, 84, 0.1);
+  max-width: 600px;
+  margin: auto;
+}
